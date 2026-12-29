@@ -1,4 +1,4 @@
-# WindowCon
+# Custom
 
 Lightweight, **100% local** Windows 11 desktop customization app — combining live wallpapers, desktop widgets, taskbar styling, and switchable profiles with **zero Chromium/WebView2 overhead**.
 
